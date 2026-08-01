@@ -1,0 +1,207 @@
+Welcome to the foodog wiki!
+
+###FooDog Language v26.13 Documentation
+
+##Type System
+
+```
+object    - Root type; all data inherits from this
+boolean   - Boolean value
+integer   - Long integer
+float     - Double-precision floating point
+complex   - 128-bit complex number
+unicode   - UTF-8 encoded string
+nill      - Universal subtype; belongs to all types; any operation with nill returns nill
+stream    - I/O stream object; built-in: out, in
+operation - Single-use operation; destroyed after execution
+set<T>    - Ordered homogeneous collection; terminated by nill
+type      - Type metadata object; defined via declaration + initialization block
+error     - Error value
+time      - Millisecond-precision timestamp
+path      - Filesystem path
+socket    - Network socket
+mem       - Raw memory buffer
+window    - GUI window
+event     - UI event
+library   - External library reference
+```
+
+##Keywords
+
+```
+if     condition:operation_block;else:operation_block
+while  condition:operation_block
+goto   label
+break
+macro  label_name = value
+import(library)
+from(library)import(content)
+return value
+```
+
+##Operators
+
+```
+A + B    Addition
+A - B    Subtraction
+A * B    Multiplication
+A / B    Division
+A % B    Modulo
+- A      Unary negation
+A == B   Equality
+A != B   Inequality
+A < B    Less than
+A > B    Greater than
+A <= B   Less than or equal
+A >= B   Greater than or equal
+A && B   Logical AND
+A || B   Logical OR
+!A       Logical NOT
+A & B    Bitwise AND
+A | B    Bitwise OR
+~A       Bitwise NOT
+A ^ B    Bitwise XOR
+A << B   Left shift
+A >> B   Right shift
+A = B    Assignment
+A.B      Member access
+A(B)     Call
+A[B]     Element access
+&A       Address-of
+*A       Dereference
+%A       Register access
+```
+
+##Type Conversion
+
+```
+target_type(value)
+Example: integer("123") -> 123
+```
+
+##Built-in Functions
+
+#Stream I/O
+
+```
+open(path, unicode mode)        stream    Open stream ("r"/"w"/"a")
+close(stream)                   nill      Close stream
+read(stream, integer bytes)     unicode   Read data
+write(stream, unicode data)     integer   Write data; returns bytes written
+seek(stream, integer offset)    nill      Move pointer
+tell(stream)                    integer   Return pointer position
+eof(stream)                     boolean   Check end-of-file
+```
+
+#Type System
+
+```
+type_of(object value)           type      Return type of value
+is_nill(object value)           boolean   Check if value is nill
+is_uninit(object value)         boolean   Check if value is uninitialized
+```
+
+#Collections / Memory
+
+```
+len(set/unicode/mem)            integer   Return length/size
+new_set()                       set       Create empty set
+append(set, object value)       nill      Append element
+remove(set, integer index)      object    Remove and return element
+new_mem(integer size)           mem       Allocate memory buffer
+resize_mem(mem, integer new_size) mem     Resize buffer
+```
+
+#Time
+
+```
+now()                           time      Current timestamp
+sleep(time ms)                  nill      Pause execution
+time(unicode time_string)       time      Parse timestamp
+```
+
+#Error Handling
+
+```
+error(unicode message)          error     Create error object
+throw(error)                    -         Throw error
+try(set<operation> blocks)      set       Catch errors; returns result set
+```
+
+#Networking
+
+```
+socket(unicode protocol, unicode address_family) socket  Create socket
+connect(socket, unicode address, integer port)   nill    Connect
+bind(socket, unicode address, integer port)      nill    Bind
+listen(socket, integer backlog)                  nill    Listen
+accept(socket)                                   socket  Accept connection
+```
+
+#Control
+
+```
+exit(integer code)              -         Exit program
+```
+
+#UI
+
+```
+open_window(unicode title, integer width, integer height, unicode mode) window  Create window
+draw(window, unicode command, object params)   nill    Drawing instruction
+poll(window)                    event     Read UI event
+run_loop(set<operation> blocks) nill      Main event loop
+```
+
+#Process
+
+```
+exec(path)                      stream    Launch subprocess
+kill(stream)                    nill      Force terminate process
+```
+
+#Special
+
+```
+func(set<operation> blocks)     operation Compress operation block
+```
+
+##Syntax
+
+1. Declaration & Definition
+
+```
+type identifier
+type identifier = value
+label:
+```
+
+2. Dynamic Object
+
+```
+object identifier
+This identifier can hold any value
+set<T> can contain object or nested set<T>
+```
+
+Comments
+
+```
+gas comment
+gas "
+multiline
+comment
+"
+```
+
+Specifications
+
+```
+1. Strongly typed, statically typed language. File extension: .foodog. Compiler written in Python.
+2. Blocks enclosed in {}, elements separated by commas.
+3. Operations return nill by default if no return statement.
+4. Parameter order matches declaration order; errors halt execution.
+5. Only two scopes: global scope and operation-local scope.
+6. Automatic GC when scope exits; all variables destroyed.
+7. No main/entry function; execution starts from the first statement.
+8. Failed operations
