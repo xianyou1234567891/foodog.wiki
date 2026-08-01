@@ -1,4 +1,4 @@
-Welcome to the foodog wiki!
+Welcome to the FooDog wiki!
 ---
 
 <details open>
