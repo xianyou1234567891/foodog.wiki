@@ -1,8 +1,9 @@
 Welcome to the foodog wiki!
 
-###FooDog Language v26.13 Documentation
 
-##Type System
+<big>**FooDog Language v26.13 Documentation**</big>
+
+<big>**Type System**</big>
 
 ```
 object    - Root type; all data inherits from this
@@ -26,7 +27,7 @@ event     - UI event
 library   - External library reference
 ```
 
-##Keywords
+<big>**Keywords**</big>
 
 ```
 if     condition:operation_block;else:operation_block
@@ -39,7 +40,7 @@ from(library)import(content)
 return value
 ```
 
-##Operators
+<big>**Operators**</big>
 
 ```
 A + B    Addition
@@ -72,16 +73,16 @@ A[B]     Element access
 %A       Register access
 ```
 
-##Type Conversion
+<big>**Type Conversion**</big>
 
 ```
 target_type(value)
 Example: integer("123") -> 123
 ```
 
-##Built-in Functions
+<big>**Built-in Functions**</big>
 
-#Stream I/O
+**Stream I/O**
 
 ```
 open(path, unicode mode)        stream    Open stream ("r"/"w"/"a")
@@ -93,7 +94,7 @@ tell(stream)                    integer   Return pointer position
 eof(stream)                     boolean   Check end-of-file
 ```
 
-#Type System
+**Type System**
 
 ```
 type_of(object value)           type      Return type of value
@@ -101,7 +102,7 @@ is_nill(object value)           boolean   Check if value is nill
 is_uninit(object value)         boolean   Check if value is uninitialized
 ```
 
-#Collections / Memory
+**Collections / Memory**
 
 ```
 len(set/unicode/mem)            integer   Return length/size
@@ -112,7 +113,7 @@ new_mem(integer size)           mem       Allocate memory buffer
 resize_mem(mem, integer new_size) mem     Resize buffer
 ```
 
-#Time
+**Time**
 
 ```
 now()                           time      Current timestamp
@@ -120,7 +121,7 @@ sleep(time ms)                  nill      Pause execution
 time(unicode time_string)       time      Parse timestamp
 ```
 
-#Error Handling
+**Error Handling**
 
 ```
 error(unicode message)          error     Create error object
@@ -128,7 +129,7 @@ throw(error)                    -         Throw error
 try(set<operation> blocks)      set       Catch errors; returns result set
 ```
 
-#Networking
+**Networking**
 
 ```
 socket(unicode protocol, unicode address_family) socket  Create socket
@@ -138,13 +139,13 @@ listen(socket, integer backlog)                  nill    Listen
 accept(socket)                                   socket  Accept connection
 ```
 
-#Control
+**Control**
 
 ```
 exit(integer code)              -         Exit program
 ```
 
-#UI
+**UI**
 
 ```
 open_window(unicode title, integer width, integer height, unicode mode) window  Create window
@@ -153,20 +154,20 @@ poll(window)                    event     Read UI event
 run_loop(set<operation> blocks) nill      Main event loop
 ```
 
-#Process
+**Process**
 
 ```
 exec(path)                      stream    Launch subprocess
 kill(stream)                    nill      Force terminate process
 ```
 
-#Special
+**Special**
 
 ```
 func(set<operation> blocks)     operation Compress operation block
 ```
 
-##Syntax
+<big>**Syntax**</big>
 
 1. Declaration & Definition
 
@@ -194,7 +195,7 @@ comment
 "
 ```
 
-Specifications
+<big>**Specifications**</big>
 
 ```
 1. Strongly typed, statically typed language. File extension: .foodog. Compiler written in Python.
