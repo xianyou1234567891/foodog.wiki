@@ -2,7 +2,7 @@ Welcome to the foodog wiki!
 ---
 
 <details open>
-<summary><b>中文版</b></summary>
+<summary><b>English edition</b></summary>
 
 <big>**FooDog Language v26.13 Documentation**</big>
 
