@@ -43,7 +43,7 @@ from(library)import(content)
 return value
 ```
 
-<big>**Operators**</big>
+<big>**Operational character**</big>
 
 ```
 A + B    Addition
