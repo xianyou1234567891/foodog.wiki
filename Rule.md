@@ -205,4 +205,50 @@ comment
 5. Only two scopes: global scope and operation-local scope.
 6. Automatic GC when scope exits; all variables destroyed.
 7. No main/entry function; execution starts from the first statement.
-8. Failed operations
+8. Failed operations return error; type conversion is also an operation.
+9. break exits the immediate enclosing loop.
+10. Operation parameters use internal uninitialized variables; class members use internal variables (uninitialized must be provided).
+11. CLI prefix: foodog.
+12. Concurrency via exec, write, read, kill.
+```
+
+<big>CLI Commands</big>
+
+```
+Command          Description
+foodog build <file.foodog>     Compile to .fbc bytecode
+foodog run <file.foodog>       Compile + execute
+foodog exec <file.fbc>         Execute bytecode
+foodog debug <file.foodog>     Debug mode
+foodog version                 Show version
+foodog help                    Show help
+foodog init <project_name>     Initialize project
+foodog install <library>       Install library
+foodog doc <file.foodog>       Generate documentation
+```
+
+<big>Standard Library Roadmap</big>
+
+```
+1. collections
+   HashMap, Queue, Stack, Ring Buffer, Ordered Tree Set
+
+2. sci
+   Matrix, Linear Algebra, Numerical Integration, Statistics
+
+3. ai
+   Tensor, Basic ML Inference, Dataset Utilities
+
+4. crypto
+   Hashing, Symmetric Encryption, Checksums
+
+5. codec
+   Regex, Base64, Zlib Compression, Encoding Conversion
+
+6. image
+   Image Loading, Pixel Manipulation (paired with built-in window/GUI)
+```
+
+2026.8.1
+
+---
