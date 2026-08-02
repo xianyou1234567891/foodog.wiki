@@ -255,4 +255,4 @@ foodog doc <file.foodog>       Generate documentation
 2026.8.1
 
 ---
-[点击这里加入 FooDoooooooooooooooooooooooooooooooooooooooog！设计群](https://github.com/xianyou1234567891/foodog/discussions)
+[Click here to join FooDoooooooooooooooooooooooooooooooooooooooog！设计群](https://github.com/xianyou1234567891/foodog/discussions)
