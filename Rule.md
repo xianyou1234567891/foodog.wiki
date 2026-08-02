@@ -1,4 +1,4 @@
-Welcome to the Introduction of FooDog Language rule!
+Welcome to the FooDog Language rule!
 ---
 
 <details open>
