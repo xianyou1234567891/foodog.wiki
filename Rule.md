@@ -255,4 +255,9 @@ foodog doc <file.foodog>       Generate documentation
 2026.8.1
 
 ---
-[Click here to join FooDoooooooooooooooooooooooooooooooooooooooog！设计群](https://github.com/xianyou1234567891/foodog/discussions)
+
+Discussions:[Click here to join FooDoooooooooooooooooooooooooooooooooooooooog！设计群](https://github.com/xianyou1234567891/foodog/discussions)
+
+---
+
+the Mascot of FooDog Language:<img width="1864" height="4096" alt="IMG20260728112920" src="https://github.com/user-attachments/assets/24454b7c-93dc-49f2-b8d2-e474b1c0dc75" />
