@@ -260,4 +260,5 @@ Discussions:[Click here to join FooDoooooooooooooooooooooooooooooooooooooooog！
 
 ---
 
-the Mascot of FooDog Language:<img width="1864" height="4096" alt="IMG20260728112920" src="https://github.com/user-attachments/assets/24454b7c-93dc-49f2-b8d2-e474b1c0dc75" />
+the Mascot of FooDog Language:
+<img width="400" style="max-width: 100%; height: auto;" src="https://github.com/user-attachments/assets/24454b7c-93dc-49f2-b8d2-e474b1c0dc75" />
