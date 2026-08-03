@@ -1,4 +1,4 @@
-Welcome to the FooDog Language rule!
+<h1>Welcome to the FooDog Language rule!</h1>
 ---
 
 <details open>
