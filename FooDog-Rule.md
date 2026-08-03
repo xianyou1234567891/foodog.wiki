@@ -167,7 +167,7 @@ kill(stream)                    nill      Force terminate process
 **Special**
 
 ```
-func(set<operation> blocks)     operation Compress operation block
+func(set<operation> blocks)     operation operation block
 ```
 
 <big>**Syntax**</big>
