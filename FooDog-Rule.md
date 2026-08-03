@@ -160,7 +160,7 @@ run_loop(set<operation> blocks) nill      Main event loop
 **Process**
 
 ```
-exec(stream)                      stream    Launch subprocess
+exec(stream)                    nill    Launch subprocess
 kill(stream)                    nill      Force terminate process
 ```
 
