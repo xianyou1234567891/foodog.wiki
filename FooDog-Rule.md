@@ -205,7 +205,7 @@ comment
 2. Blocks enclosed in {}, elements separated by commas.
 3. Operations return nill by default if no return statement.
 4. Parameter order matches declaration order; errors halt execution.
-5. Only two scopes: global scope and operation-local scope.
+5. Only three scopes: global scope, operation-local scope and type-locam scopes.
 6. Automatic GC when scope exits; all variables destroyed.
 7. No main/entry function; execution starts from the first statement.
 8. Failed operations return error; type conversion is also an operation.
